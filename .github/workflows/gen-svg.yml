@@ -40,7 +40,7 @@ jobs:
 
     - name: Generate mermaid diagrams to svg
       if: steps.changed-files.outputs.any_changed == 'true'
-      uses: uni-3/render-mermaid-svg@v1
+      uses: uni-3/render-mermaid-svg@v2
       with:
         input-files: ${{ steps.changed-files.outputs.all_changed_files }}
         icon-packages: ${{ env.ICON_PACKAGES }}
