@@ -46,7 +46,7 @@ jobs:
         icon-packages: ${{ env.ICON_PACKAGES }}
 
     - name: Auto commit
-      uses: stefanzweifel/git-auto-commit-action@v5.2.0
+      uses: stefanzweifel/git-auto-commit-action@v7.3.1
       with:
         commit_message: Generate Mermaid diagrams for changed files
         file_pattern: '**/*.svg'
