@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v4.4.0'
         - 'stefanzweifel/git-auto-commit-action@v5.2.0'
         - 'tj-actions/changed-files@v45.0.2'
-        - 'uni-3/render-mermaid-svg@v1'
+        - 'uni-3/render-mermaid-svg@v2'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/gh-actions-lock@verify/v0.5.1'
@@ -37,8 +37,8 @@ dependencies:
         commit: 'sha1-48d8f15b2aaa3d255ca5af3eba4870f807ce6b3c'
         owner_id: 67116787
         repo_id: 344672439
-    'uni-3/render-mermaid-svg@v1':
-        ref: 'v1'
-        commit: 'sha1-c2588b92c63494717fb336fb5aa2e8b72f6c502c'
+    'uni-3/render-mermaid-svg@v2':
+        ref: 'v2'
+        commit: 'sha1-034e899ed662658209a14456f0897d3d890eff2d'
         owner_id: 31564310
         repo_id: 1018731676
